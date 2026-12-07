@@ -4,7 +4,7 @@ name: collect
 # Blizzard publishes about one snapshot an hour; a run that finds nothing new commits nothing.
 on:
   schedule:
-    - cron: '9,39 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
